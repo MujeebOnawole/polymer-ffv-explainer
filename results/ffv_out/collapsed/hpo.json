@@ -1,0 +1,308 @@
+[
+  {
+    "hp": {
+      "hidden": [
+        256,
+        512
+      ],
+      "ffn": 128,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0005858030380205617,
+      "weight_decay": 9.206774450473765e-06
+    },
+    "val_mae": 0.00969400629401207,
+    "best_epoch": 58
+  },
+  {
+    "hp": {
+      "hidden": [
+        256,
+        256
+      ],
+      "ffn": 64,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.2,
+      "lr": 0.0012413221485073106,
+      "weight_decay": 3.864096091214387e-06
+    },
+    "val_mae": 0.010401039384305477,
+    "best_epoch": 73
+  },
+  {
+    "hp": {
+      "hidden": [
+        128,
+        256,
+        512
+      ],
+      "ffn": 128,
+      "ffn_dropout": 0.1,
+      "rgcn_dropout": 0.1,
+      "lr": 0.0011441609576448813,
+      "weight_decay": 4.755279293985852e-06
+    },
+    "val_mae": 0.00790800154209137,
+    "best_epoch": 63
+  },
+  {
+    "hp": {
+      "hidden": [
+        512,
+        512
+      ],
+      "ffn": 64,
+      "ffn_dropout": 0.2,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0006976389209904557,
+      "weight_decay": 4.149649517654427e-06
+    },
+    "val_mae": 0.009673227556049824,
+    "best_epoch": 55
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128,
+        256
+      ],
+      "ffn": 32,
+      "ffn_dropout": 0.2,
+      "rgcn_dropout": 0.2,
+      "lr": 0.0006252343416008956,
+      "weight_decay": 3.0505570570688837e-06
+    },
+    "val_mae": 0.009719817899167538,
+    "best_epoch": 91
+  },
+  {
+    "hp": {
+      "hidden": [
+        128,
+        128,
+        256
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.1,
+      "rgcn_dropout": 0.2,
+      "lr": 0.0008520497058129512,
+      "weight_decay": 9.694733617633895e-06
+    },
+    "val_mae": 0.008263473398983479,
+    "best_epoch": 33
+  },
+  {
+    "hp": {
+      "hidden": [
+        512,
+        512
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.1,
+      "rgcn_dropout": 0.3,
+      "lr": 0.0009061515564326155,
+      "weight_decay": 3.1229759644512475e-06
+    },
+    "val_mae": 0.008359434083104134,
+    "best_epoch": 29
+  },
+  {
+    "hp": {
+      "hidden": [
+        512,
+        512
+      ],
+      "ffn": 32,
+      "ffn_dropout": 0.2,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0008814492151298642,
+      "weight_decay": 2.4099974514630686e-06
+    },
+    "val_mae": 0.008914271369576454,
+    "best_epoch": 43
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128
+      ],
+      "ffn": 128,
+      "ffn_dropout": 0.2,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0009804984432778367,
+      "weight_decay": 8.753738652097692e-06
+    },
+    "val_mae": 0.008744613267481327,
+    "best_epoch": 64
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128
+      ],
+      "ffn": 32,
+      "ffn_dropout": 0.3,
+      "rgcn_dropout": 0.3,
+      "lr": 0.0008281879687223371,
+      "weight_decay": 2.2111106748010885e-06
+    },
+    "val_mae": 0.012101806700229645,
+    "best_epoch": 91
+  },
+  {
+    "hp": {
+      "hidden": [
+        256,
+        512
+      ],
+      "ffn": 128,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0009591240186900866,
+      "weight_decay": 3.039697104801368e-06
+    },
+    "val_mae": 0.01370232179760933,
+    "best_epoch": 41
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.3,
+      "rgcn_dropout": 0.3,
+      "lr": 0.0008764475874629585,
+      "weight_decay": 6.720096711635697e-06
+    },
+    "val_mae": 0.009317884221673012,
+    "best_epoch": 42
+  },
+  {
+    "hp": {
+      "hidden": [
+        128,
+        128,
+        256
+      ],
+      "ffn": 32,
+      "ffn_dropout": 0.3,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0010592066781294409,
+      "weight_decay": 7.098836085996027e-06
+    },
+    "val_mae": 0.009432520717382431,
+    "best_epoch": 48
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128,
+        256
+      ],
+      "ffn": 32,
+      "ffn_dropout": 0.3,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0006169567441396094,
+      "weight_decay": 2.2805144530187586e-06
+    },
+    "val_mae": 0.01161955762654543,
+    "best_epoch": 97
+  },
+  {
+    "hp": {
+      "hidden": [
+        256,
+        256
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.3,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0013097381674190799,
+      "weight_decay": 4.274454851507418e-06
+    },
+    "val_mae": 0.008677146397531033,
+    "best_epoch": 33
+  },
+  {
+    "hp": {
+      "hidden": [
+        128,
+        256,
+        512
+      ],
+      "ffn": 64,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.1,
+      "lr": 0.0010163824752853154,
+      "weight_decay": 6.371256073229917e-06
+    },
+    "val_mae": 0.01005149818956852,
+    "best_epoch": 29
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.2,
+      "lr": 0.0006333666127872344,
+      "weight_decay": 5.596331771182998e-06
+    },
+    "val_mae": 0.012383010238409042,
+    "best_epoch": 59
+  },
+  {
+    "hp": {
+      "hidden": [
+        512,
+        512
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.4,
+      "lr": 0.0005899138603727389,
+      "weight_decay": 4.345922633801206e-06
+    },
+    "val_mae": 0.01026672963052988,
+    "best_epoch": 32
+  },
+  {
+    "hp": {
+      "hidden": [
+        64,
+        128
+      ],
+      "ffn": 256,
+      "ffn_dropout": 0.4,
+      "rgcn_dropout": 0.2,
+      "lr": 0.0009555072086465373,
+      "weight_decay": 2.0804067041043403e-06
+    },
+    "val_mae": 0.012121274136006832,
+    "best_epoch": 37
+  },
+  {
+    "hp": {
+      "hidden": [
+        256,
+        512
+      ],
+      "ffn": 128,
+      "ffn_dropout": 0.2,
+      "rgcn_dropout": 0.4,
+      "lr": 0.001240126371684666,
+      "weight_decay": 8.31729490230429e-06
+    },
+    "val_mae": 0.008988541550934315,
+    "best_epoch": 39
+  }
+]

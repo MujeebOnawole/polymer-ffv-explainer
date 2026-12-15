@@ -1,0 +1,16 @@
+{
+  "all": {
+    "pairs": 166,
+    "scaffold_groups": 114,
+    "observed_positive": 78,
+    "prediction_sign_agrees": 119,
+    "masking_sign_agrees": 101
+  },
+  "both_test": {
+    "pairs": 18,
+    "scaffold_groups": 15,
+    "observed_positive": 9,
+    "prediction_sign_agrees": 14,
+    "masking_sign_agrees": 12
+  }
+}

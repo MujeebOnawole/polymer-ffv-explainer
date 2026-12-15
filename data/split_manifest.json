@@ -1,0 +1,84 @@
+{
+  "seed": 42,
+  "n": 7874,
+  "excluded_ids_not_two_star": [
+    1733327889,
+    1754987570,
+    1512069165,
+    159632571,
+    695536292,
+    109027922,
+    720567395,
+    1524213012,
+    750380744,
+    388271536,
+    1484029097,
+    1224767743,
+    310843241,
+    640368237,
+    1308663062,
+    1535630026,
+    150541495,
+    559874694
+  ],
+  "split_sha256": "44069d6c9a7f3e53f0483af92d0cb0d9a59b20697c70407dc259be8efaae5663",
+  "source_sha256": "e36fe6097f48d3299a944dbaefce58edd3261fd7abc042324f111cba365269b9",
+  "counts": {
+    "train": 5242,
+    "test": 1140,
+    "calib": 746,
+    "select": 746
+  },
+  "n_groups": 3498,
+  "acyclic_by_split": {
+    "train": 484,
+    "test": 160,
+    "calib": 157,
+    "select": 64
+  },
+  "nylon_n": 37,
+  "motifs": {
+    "spirobifluorene": {
+      "train": {
+        "molecules": 22,
+        "scaffolds": 1
+      },
+      "select": {
+        "molecules": 0,
+        "scaffolds": 0
+      },
+      "calib": {
+        "molecules": 0,
+        "scaffolds": 0
+      },
+      "test": {
+        "molecules": 3,
+        "scaffolds": 2
+      }
+    },
+    "triptycene": {
+      "train": {
+        "molecules": 13,
+        "scaffolds": 1
+      },
+      "select": {
+        "molecules": 0,
+        "scaffolds": 0
+      },
+      "calib": {
+        "molecules": 0,
+        "scaffolds": 0
+      },
+      "test": {
+        "molecules": 4,
+        "scaffolds": 3
+      }
+    }
+  },
+  "ffv_mean_by_split": {
+    "calib": 0.3658,
+    "select": 0.3686,
+    "test": 0.3647,
+    "train": 0.3674
+  }
+}

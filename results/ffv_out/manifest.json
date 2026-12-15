@@ -1,0 +1,20 @@
+{
+  "split_sha256": "44069d6c9a7f3e53f0483af92d0cb0d9a59b20697c70407dc259be8efaae5663",
+  "source_sha256": "082b9c17af7ca8991e9de615994fcfc7365fda9795cf00d29626cec0e949895d",
+  "seed": 42,
+  "code_sha256": {
+    "ffv_lib.py": "77309d33726c8fd2f45742fbdabe3bd4e72877b14ef56a968dc0607c4924bb79",
+    "pipeline.py": "07baba64669f1db6dd47d53ed1c578b8a917b1a916d325d2d75781d77641661c"
+  },
+  "torch": "2.11.0+cu130",
+  "torch_geometric": "2.8.1",
+  "rdkit": "2026.09.2",
+  "device": "Tesla T4",
+  "arms": [
+    "explicit",
+    "collapsed",
+    "deleted",
+    "edge_only"
+  ],
+  "smoke": false
+}

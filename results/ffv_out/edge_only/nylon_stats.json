@@ -1,0 +1,15 @@
+{
+  "n_polymers": 37,
+  "ffv": {
+    "spearman": 0.9859348019151926,
+    "permutation_p": 9.999000099990002e-05
+  },
+  "predicted": {
+    "spearman": 0.9991689913683137,
+    "permutation_p": 9.999000099990002e-05
+  },
+  "mean_delta_per_CH2": {
+    "spearman": -0.9627880060599721,
+    "permutation_p": 9.999000099990002e-05
+  }
+}

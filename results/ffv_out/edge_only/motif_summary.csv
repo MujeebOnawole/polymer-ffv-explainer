@@ -1,0 +1,9 @@
+motif,split,scaffold_groups,molecules,mean_of_group_means,groups_positive
+CF3,calib,35,54,-0.004281414210796357,0
+CF3,select,51,82,-0.0037001750652306997,1
+CF3,test,65,94,-0.002639082473167133,1
+CF3,train,236,427,-0.0032321696231762567,7
+spirobifluorene,test,2,3,0.03988019078969955,2
+spirobifluorene,train,1,22,0.058868451822887774,1
+triptycene,test,3,4,0.033189494411150613,3
+triptycene,train,1,13,0.06600129191692058,1

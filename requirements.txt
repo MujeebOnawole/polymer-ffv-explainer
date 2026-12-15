@@ -1,0 +1,11 @@
+# versions of the reported run
+torch==2.11.0
+torch-geometric==2.8.1
+rdkit==2026.09.2
+chemprop
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pillow
